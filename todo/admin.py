@@ -4,7 +4,7 @@ from .models import Task
 # Register your models here.
 
 class TaskAdmin(admin.ModelAdmin):
-    list_display = ('task', 'is_complted', 'created_at', 'modeified_at')
+    list_display = ('task', 'is_completed', 'created_at', 'modified_at')
     search_fields = ('task',)
     
 
